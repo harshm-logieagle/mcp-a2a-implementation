@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "dev-context": {
+      "command": "d:\\Harsh\\Projects-test\\GoogleADK\\.venv\\Scripts\\python.exe",
+      "args": [
+        "d:\\Harsh\\Projects-test\\GoogleADK\\server.py"
+      ]
+    }
+  }
+}
